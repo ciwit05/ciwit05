@@ -31,6 +31,8 @@ Analyzed 15.2M sessions of USDA.gov traffic data (GSA Digital Analytics Program,
 
 **Skills:** Python · pandas · scikit-learn · Logistic Regression · Isolation Forest · Gradient Boosting · Data Visualization · Excel
 
+[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://usda-engagement-intelligence.streamlit.app)
+
 ### Hotel Booking Cancellations — Data Cleaning & Exploratory Analysis
 Cleaned and explored 119,390 real bookings from two Portuguese hotels to find what drives cancellations, which affect 37% of bookings. Documented every data-quality fix, flagged leaky variables, and set up a year-based train/test split for a cancellation-risk model.
 
