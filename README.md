@@ -17,6 +17,27 @@ I am currently a senior studying Business Analytics with a minor in Business Eco
 |--------|-------------|------|
 | B.S. Business Analytics | Purdue University | 2026 |
 
+## 📊 Projects
+
+### Heart Disease Screening Tool — Predictive Risk Ranking
+Built a model that ranks patients on a cardiac clinic's elective waitlist by heart-disease risk, so limited testing slots go to the people most likely to need them. I compared logistic regression, a decision tree, a random forest and gradient boosting on the UCI Cleveland dataset (303 patients), using 5-fold cross-validation and choosing models mainly on recall. The final logistic regression reached a CV recall of 0.80 (ROC-AUC 0.89). I then turned it into a live web tool where users can compare referral order against model order. This was an exploratory class project, not a clinical tool.
+
+**Skills:** Python · pandas · scikit-learn · Logistic Regression · Random Forest · Cross-Validation · HTML/JavaScript
+
+[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://cathlab-waitlist.github.io/tool/)
+
+### USDA.gov Visitor Engagement & Bot Detection — Predictive Analytics
+Analyzed 15.2M sessions of USDA.gov traffic data (GSA Digital Analytics Program, Sep 2025–Sep 2026) across six key pages. Built a rule-based plus Isolation Forest system that flagged 55% of sessions as likely automated. Removing that traffic raised measured engagement from 38% to 56%. Then trained a logistic regression model to predict engaged sessions on the remaining human traffic (AUC 0.640 vs. 0.572 for a page-only baseline, validated on a time-based holdout). Grouped visitors into six user profiles and ranked them by how many engaged sessions better design could recover, which led to recommendations such as a mobile AI answer box for the homepage.
+
+**Skills:** Python · pandas · scikit-learn · Logistic Regression · Isolation Forest · Gradient Boosting · Data Visualization · Excel
+
+### Hotel Booking Cancellations — Data Cleaning & Exploratory Analysis
+Cleaned and explored 119,390 real bookings from two Portuguese hotels to find what drives cancellations, which affect 37% of bookings. Documented every data-quality fix, flagged leaky variables, and set up a year-based train/test split for a cancellation-risk model.
+
+**Skills:** Python · pandas · NumPy · Matplotlib · Data Cleaning · EDA
+
+[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](YOUR_LINK)
+
 ## 🛠️ Skills / Tech Stack
 
 **Languages**  
