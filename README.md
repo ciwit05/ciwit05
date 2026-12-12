@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋, I'm Cole Witmer</h1>
 <h3 align="center">A business analytics student at Purdue!</h3>
 
-About Me: I am currently a senior studying Business Analytics with a minor in Business Economics at Purdue University's Daniels School of Business. I have hands-on experience in data visualization, data mining, and project management and I’m passionate about using data to solve problems and build actionable insights. I'm always learning, curious, and ready to tackle real-world business challenges. I'm looking to apply these analytical skills to a business role, where I can continue to grow and develop those skills as well as others.
+I am currently a senior studying Business Analytics with a minor in Business Economics at Purdue University's Daniels School of Business. I have hands-on experience in data visualization, data mining, and project management and I’m passionate about using data to solve problems and build actionable insights. I'm always learning, curious, and ready to tackle real-world business challenges. I'm looking to apply these analytical skills to a business role, where I can continue to grow and develop those skills as well as others.
 
 - I'm currently working on [USDA analytics project](https://usda-engagement-intelligence.streamlit.app)
 
@@ -16,6 +16,27 @@ About Me: I am currently a senior studying Business Analytics with a minor in Bu
 | Degree | Institution | Year |
 |--------|-------------|------|
 | B.S. Business Analytics | Purdue University | 2026 |
+
+## 🛠️ Skills / Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Data & Visualization**  
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Libraries**  
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
