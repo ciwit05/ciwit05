@@ -1,6 +1,8 @@
 <h1 align="center">Hey 👋, I'm Cole Witmer</h1>
 <h3 align="center">A business analytics student at Purdue!</h3>
 
+About Me: I am currently a senior studying Business Analytics with a minor in Business Economics at Purdue University's Daniels School of Business. I have hands-on experience in data visualization, data mining, and project management and I’m passionate about using data to solve problems and build actionable insights. I'm always learning, curious, and ready to tackle real-world business challenges. I'm looking to apply these analytical skills to a business role, where I can continue to grow and develop those skills as well as others.
+
 - I'm currently working on [USDA analytics project](https://usda-engagement-intelligence.streamlit.app)
 
 - I'm currently working on a demo [Heart Disease Screening Tool](https://cathlab-waitlist.github.io/tool/)
@@ -8,6 +10,12 @@
 - 📫 How to reach me **ciwit05@gmail.com**
 
 - 📄 Know about my experiences [https://cole-witmer-resume-2026.tiiny.site](https://cole-witmer-resume-2026.tiiny.site)
+
+- ## 🎓 Education
+
+| Degree | Institution | Year |
+|--------|-------------|------|
+| B.S. Business Analytics | Purdue University | 2026 |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
