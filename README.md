@@ -7,7 +7,7 @@ I am currently a senior studying Business Analytics with a minor in Business Eco
 
 - I'm currently working on a demo [Heart Disease Screening Tool](https://cathlab-waitlist.github.io/tool/)
 
-- 📫 How to reach me **ciwit05@gmail.com**
+- 📫 How to reach me: [yourname@purdue.edu](mailto:yourname@purdue.edu) · [ciwit05@gmail.com](mailto:ciwit05@gmail.com)
 
 - 📄 Know about my experiences [https://cole-witmer-resume-2026.tiiny.site](https://cole-witmer-resume-2026.tiiny.site)
 
