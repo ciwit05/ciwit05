@@ -11,7 +11,7 @@ I am currently a senior studying Business Analytics with a minor in Business Eco
 
 - 📄 Know about my experiences [https://cole-witmer-resume-2026.tiiny.site](https://cole-witmer-resume-2026.tiiny.site)
 
-- ## 🎓 Education
+## 🎓 Education
 
 | Degree | Institution | Year |
 |--------|-------------|------|
