@@ -25,6 +25,7 @@ Built a model that ranks patients on a cardiac clinic's elective waitlist by hea
 **Skills:** Python · pandas · scikit-learn · Logistic Regression · Random Forest · Cross-Validation · HTML/JavaScript
 
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](https://cathlab-waitlist.github.io/tool/)
+[![View Poster](https://img.shields.io/badge/View_Poster-1a1a2e?style=for-the-badge)](https://cathlab-waitlist.github.io/tool/poster.pdf)
 
 ### USDA.gov Visitor Engagement & Bot Detection — Predictive Analytics
 Analyzed 15.2M sessions of USDA.gov traffic data (GSA Digital Analytics Program, Sep 2025–Sep 2026) across six key pages. Built a rule-based plus Isolation Forest system that flagged 55% of sessions as likely automated. Removing that traffic raised measured engagement from 38% to 56%. Then trained a logistic regression model to predict engaged sessions on the remaining human traffic (AUC 0.640 vs. 0.572 for a page-only baseline, validated on a time-based holdout). Grouped visitors into six user profiles and ranked them by how many engaged sessions better design could recover, which led to recommendations such as a mobile AI answer box for the homepage.
